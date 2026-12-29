@@ -1,0 +1,58 @@
+LUCIs-Pong/
+│
+├── C++20
+│   └── Primary programming language
+│       └── Game logic, application logic and engine systems
+│
+├── Visual Studio 2022
+│   └── IDE (Integrated Development Environment)
+│       └── Writing, organizing and debugging C++ code
+│
+├── MSVC
+│   └── C++ Compiler
+│       └── Compiles C++ source code into object files
+│
+├── CMake
+│   └── Build System Generator
+│       └── Configures the project and generates build files
+│       └── Manages source files, dependencies and linking
+│
+├── OpenGL 4.5 Core
+│   └── Graphics API
+│       └── Communicates rendering commands to the GPU
+│       └── Handles drawing, buffers, shaders and textures
+│
+├── GLFW
+│   └── Windowing and Input Library
+│       └── Creates and manages application windows
+│       └── Handles keyboard and mouse input
+│       └── Creates an OpenGL context
+│
+├── GLAD
+│   └── OpenGL Function Loader
+│       └── Loads OpenGL function pointers
+│       └── Allows our application to access OpenGL functions
+│
+├── GLM
+│   └── Mathematics Library
+│       └── Provides vectors, matrices and mathematical operations
+│       └── Useful for graphics transformations and calculations
+│
+├── Git
+│   └── Version Control System
+│       └── Tracks changes in source code
+│       └── Allows us to manage different versions of the project
+│
+├── GitHub
+│   └── Remote Repository Hosting
+│       └── Stores and shares our Git repository
+│
+├── RenderDoc
+│   └── Graphics Debugging Tool
+│       └── Captures and inspects rendered frames
+│       └── Helps investigate GPU rendering problems
+│
+└── GLSL
+    └── OpenGL Shading Language
+        └── Language used to write GPU shaders
+        └── Controls vertex processing and pixel coloring

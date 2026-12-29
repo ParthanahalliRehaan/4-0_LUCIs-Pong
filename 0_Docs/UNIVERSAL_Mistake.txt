@@ -1,0 +1,15 @@
+1. Never Learn A or Aaaaaa THING from online/offline course BUT just can get the index of learnings from the course. For instance, just observer 10 courses index, make a union of those and tell GPT to enhance it.
+
+2. Never Start with big projects.
+
+3. Learning a language means what? It means not just mugging up but also must look at others code and understand it just like a normal Language.
+
+PLAN:
+1. Make small projects in C++ for a 2 months. LIKE 2D
+2. Shift to Voxel for 3 months i.e, 3D
+3. Don't ever watch Videos/Courses offline | online.
+4. Just ask GPT for a small project to make in 2 months. Make it learn something new.
+How to learn? First project learn with GPT. Learn standards from GPT/Articles.... Second project make without GPT. Prepare Docs for each project.
+
+RULE:
+1. Do the manual programming first then alternate from VS. for eg defining Macros in the VS Settings

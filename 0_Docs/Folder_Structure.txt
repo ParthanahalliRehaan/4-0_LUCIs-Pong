@@ -1,0 +1,22 @@
+LUCIs-Pong/
+│
+├── CMakeLists.txt          # CMake build configuration
+│
+├── Dependencies/           # External libraries (GLFW, GLAD, GLM)
+│
+├── Source/                 # All C++ source and header files
+│   │
+│   ├── Core/               # Application lifecycle and game loop
+│   │
+│   ├── Platform/           # Window creation and keyboard/mouse input
+│   │
+│   ├── Renderer/           # OpenGL rendering and shader management
+│   │
+│   └── Game/               # Pong gameplay, ball, paddles and scoring
+│
+├── Assets/                 # Game resources
+│   └── Shaders/            # GLSL vertex and fragment shaders
+│
+├── Docs/                   # Project documentation and learning notes
+│
+└── Build/                  # Generated build files and executable

@@ -1,0 +1,102 @@
+## **Phase 1: Foundation & Window**
+
+Days 1–3
+
+| Day | What we build                           | Expected result    |
+| --- | --------------------------------------- | ------------------ |
+| 01  | Project setup, CMake, dependencies, Git | Compiling project  |
+| 02  | GLFW window and OpenGL context          | Window opens       |
+| 03  | GLAD initialization, OpenGL setup       | OpenGL initialized |
+
+**Concepts:** Compilation, linking, libraries, headers, entry point, OpenGL context.
+
+## **Phase 2: Rendering Engine**
+
+Days 4–7
+
+| Day | What we build               | Expected result            |
+| --- | --------------------------- | -------------------------- |
+| 04  | First triangle using OpenGL | Triangle rendered          |
+| 05  | Vertex and fragment shaders | Understand shader pipeline |
+| 06  | Rectangle rendering         | Render 2D rectangles       |
+| 07  | Basic Renderer class        | Reusable rendering system  |
+
+**Concepts:** GPU, rendering pipeline, vertices, buffers, shaders, draw calls.
+
+[Hello World in Open GL | Minhaz’s Blog](https://images.openai.com/static-rsc-4/P9cmaybZYbX8KqQAuzz1OVvLsz3qW3e0e9cc9pI0sksFuzi6HJunczmngKa88MxxSH96ONMlqke-blCL7HfMIzsFDjIUMS4Ge0dgYx7oLRzVLrWDupSlTgUvdJsnqDM67pR8WvGZRb_-WZTsqaG8uK_wZVf8zi0OD6VNdeIvUW8?purpose=inline)
+
+[University of British Columbia CPSC 314 Computer Graphics](https://images.openai.com/static-rsc-4/7GCbPgFCvaSM1A9bP8rbsosF8V-9HdFn32P9fvzb3mbpfs4D-cxJkgz3PCV_J5ljXkDgg4nIGork7xakGcrF3DS-5yP5K60buCS3xvVA8LUztsdnrmBRf6tA59OQES-58DW4IVQREXbaR_-eyefgr9EMYvZpzsJ57L7yL3GUk74?purpose=inline)
+
+[OpengGL教程(一)---OpenGL环境的配置(GLFW3,GLAD)\_opengl glfw-CSDN博客](https://images.openai.com/static-rsc-4/az2w_tacJIE5qJmfV6qnB916XbCiofRmVL1cWzJUbUsrdEJxg2gSc1FIOJwUwTSOyznEyUG5O08tNQt9ZF-4hV9D8xLsWXGzOHbuQZndK9Z_Od29gPUGLDhOgPH_PPgq7VSeiYa9PTWTWHk0RNiMmhO9Zw0IlRYrQLRQ7FezjA0?purpose=inline)
+
+8
+
+## **Phase 3: Core Engine**
+
+Days 8–10
+
+| Day | What we build       | Expected result           |
+| --- | ------------------- | ------------------------- |
+| 08  | Game Loop           | Continuous execution      |
+| 09  | Time and Delta Time | Frame-independent updates |
+| 10  | Input System        | Keyboard input working    |
+
+**Concepts:** Application lifecycle, update, render, frame rate, events, input polling.
+
+## **Phase 4: Game Objects & Movement**
+
+Days 11–13
+
+| Day | What we build              | Expected result         |
+| --- | -------------------------- | ----------------------- |
+| 11  | Transform and Game Objects | Paddle and ball objects |
+| 12  | Paddle movement            | Two-player controls     |
+| 13  | Ball movement and velocity | Moving ball             |
+
+**Concepts:** OOP, classes, composition, vectors, position, velocity.
+
+## **Phase 5: Custom Physics Engine**
+
+Days 14–17
+
+This is where we build our own physics and collision systems.
+
+| Day | What we build        | Expected result                   |
+| --- | -------------------- | --------------------------------- |
+| 14  | Physics foundations  | Position, velocity, acceleration  |
+| 15  | Collision Detection  | Detect paddle and wall collisions |
+| 16  | Collision Resolution | Respond to collisions             |
+| 17  | Physics integration  | Complete Pong physics             |
+
+**Concepts:** AABB collision, vectors, reflection, collision response, simulation timestep.
+
+[Коллизии | GameDev help](https://images.openai.com/static-rsc-4/5mhYLpRk6E8c_u3X8-SzsvCQq2eobkJJQF4gbcQbHBi5uaWy8puiwgJV51rk2YmPD1aQ8kOIUFrscZf7zBoBtQ4oRGHPbgnb47TFM2YfeEiy9qKke_WzDiLO10dC0nwbqsI6QgZnjKxSqXkwIZXRK7bTUJtnMuI_rWsZjXnFaXo?purpose=inline)
+
+[gg.xetren.com](https://gg.xetren.com/collisions?utm_source=chatgpt.com)
+
+## **Phase 6: Game Logic & Completion**
+
+Days 18–20
+
+| Day | What we build           | Expected result                    |
+| --- | ----------------------- | ---------------------------------- |
+| 18  | Scoring System          | Player scores                      |
+| 19  | Game States and Restart | Start, playing, game over, restart |
+| 20  | Testing and polishing   | Playable LUCIs-Pong                |
+
+[Lecture 0: Pong - CS50's Introduction to Game Development](https://images.openai.com/static-rsc-4/fewM0hX8QaEHQRMbYSvXhhPRV7sCupbMqhkpNJNUlvJNNrdI7BYOCiDZ9EQF7c3pftqbh3KSQH3TRI69AcbW6h4UyKOFKr_NzrwlaAPKYH8HC4i7EW5IRWOa2NpWEZX3Ac-ad7l2-kj19duPb6YMp9ybBgo7o9ajy1EhucXvR00?purpose=inline)
+
+[cs50.harvard.edu](https://cs50.harvard.edu/games/notes/0/?utm_source=chatgpt.com)
+
+# **How to spend your 2 hours**
+
+Use the same structure every session.
+
+| Time   | Activity                               |
+| ------ | -------------------------------------- |
+| 20 min | Understand today's concept             |
+| 25 min | Design the system and ask questions    |
+| 60 min | Implement it yourself                  |
+| 15 min | Test, debug and explain what you built |
+
+**Golden rule:** Never move to the next day's task just because the clock says so. Move when the current day's result works and you can explain how it works.

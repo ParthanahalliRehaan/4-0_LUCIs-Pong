@@ -1,0 +1,93 @@
+01 - PROGRAMMING FUNDAMENTALS
+1. Programming Language:
+   A formal language used to express instructions and logic that computers can execute.
+
+2. Programming vs Scripting:
+   Programming involves creating software and underlying systems, whereas scripting commonly involves controlling or automating existing systems.
+   Note: C++ can be used for scripting, and Python can build complete software systems.
+
+3. Compiler:
+   Translates source code into machine code or another executable representation.
+
+4. Game Engine:
+   A reusable collection of systems and tools used to develop and run games.
+
+02 - WHY C++?
+1. C++:
+   A compiled, general-purpose programming language offering high performance and fine-grained control over memory and system resources.
+
+2. Why C++ for Game Engines?
+   Offers performance, memory control, hardware access, multithreading and a mature game-development ecosystem.
+
+3. Alternatives:
+   Rust: Systems programming.
+   C#: Gameplay and application development.
+   Lua: Gameplay scripting.
+
+4. Our Choice:
+   C++ is our primary language for game engine programming.
+
+03 - LAYERs in a GAME ENGINE?
+LAYERS = Separation of responsibilities with
+         controlled dependencies between systems.
+LAYER 1 - PLATFORM LAYER
+Abstracts operating-system and hardware interactions.
+
+- Window Management
+- Input Devices
+- File System
+- Audio Device
+- Graphics API Interface
+LAYER 2 - CORE LAYER
+Provides fundamental utilities required by all engine systems.
+
+- Mathematics
+- Memory Management
+- Data Structures
+- Logging
+- Timing
+- Events
+LAYER 3 - RESOURCE / ASSET LAYER
+Handles loading, storing, caching and unloading game assets.
+
+- Texture Management
+- Audio Resources
+- Asset Loading
+- Resource Cache
+LAYER 4 - FUNCTION / SUBSYSTEM LAYER
+Provides the engine's major functional systems.
+
+- Rendering System
+- Physics Engine (Built from scratch)
+- Collision Detection & Resolution
+- Animation System
+- Audio System
+- Input System
+LAYER 5 - SCENE / GAME LAYER
+Organises the game world and implements game-specific behaviour.
+
+- Entities
+- Components
+- Scene Management
+- Game Logic
+- Gameplay Systems
+LAYER 6 - TOOL / EDITOR LAYER
+Provides tools for creating, inspecting and debugging games.
+
+- Scene Editor
+- Inspector
+- Debugging Tools
+- Profiler
+- Dear ImGui Interfaces
+
+DEPENDENCY RULE
+Higher layers can depend on lower layers.
+
+Lower layers should NOT depend on higher layers.
+
+Example:
+Physics -> Core
+Editor -> Rendering
+Gameplay -> Physics
+
+Core should never depend on Gameplay.

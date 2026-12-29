@@ -1,0 +1,27 @@
+IMPORTANT RULE:
+Don't make notes in paper. Make em in MIND!
+QNS:
+1. What is a programming Language?
+2. Whats the reason that C++ is suitable for Game Engine Programming? Is it else Which is better?
+3. How to Setup C++? What are various Compilers i.e, MSVC,...?
+4. What are the different tools I will need to become a decent Game Engine programmer, OpenGL, Vulkan, ImGUI… ?
+FOLLOW UP QNS:
+1.A. Whats the difference between programming language and Scripting?
+2.A. Before understanding "The reason for C++". Understand What a Game engine is & What it does?
+2.B. Make a List of things a 2D Game Engine requires based on levels like, level 1 Root point...,
+
+GOAL:
+1. Ask Qns, Learn, build a small projects
+
+ABOUT ME:
+1. I know some basic information about C++, Till OOPs So we are going to rush towards OOPs then slow down!
+
+POINT TO BE NOTED:
+QNS 3,4 - I just want a small important list!
+
+RULE:
+Rule 1. Make Concise Notes. 
+	HOW TO CONQUER RULE 1?
+		Imagine making Chicken we skin it (Remove the useless, Its irrelevant for me), boil, gather all meat that's needed, rest we give to the dogs..., BUT before throwing we make the broth with the leftover?
+	HOW TO KNOW Whether its Relevant or irrelevant for me?
+		Before answering ask 100s of QNS.
